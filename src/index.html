@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+    <title>Game</title>
+</head>
+<body>
+    <dialog id="start_popup">
+        <h2 id="popup_h2">BREAKOUT</h2>
+        <p>Press SPACE to begin</p>
+    </dialog>
+
+    <dialog id="gameOver_popup">
+        <h2 id="gameOver_h2">GAME OVER</h2>
+        <p id="num_points"></p>
+        <button class="againButton">PLAY AGAIN</button>
+    </dialog>
+
+    <dialog id="win_popup">
+        <h2 id="win_h2">YOU WIN!</h2>
+        <button class="againButton">PLAY AGAIN</button>
+    </dialog>
+
+    <canvas id="myCanvas" width="800" height="500">
+        Your browser does not support the HTML5 canvas tag.
+    </canvas>
+</body>
+</html>
