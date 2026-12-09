@@ -27,7 +27,7 @@ function drawBat(bat){
 }
 
 function drawBall(ball){
-    context.fillStyle = "white"
+    context.fillStyle = "white";
     context.fillRect(Math.round(ball.x), Math.round(ball.y), ball.side_len, ball.side_len);
 }
 
@@ -48,7 +48,7 @@ function draw3DBlock(x, y, width, height, color) {
 
 const block_x_start = 15;
 const block_y_start = 50;
-const glow_color = "white"
+const glow_color = "white";
 const horizontal_gap = 30;
 const vertical_gap = 15;
 
@@ -71,7 +71,7 @@ function drawRectangles(bat, ball){
             draw3DBlock(x, y, block_width, block_height, block_colors[row % block_colors.length]);
         }
     }
-    context.shadowBlur = 0
+    context.shadowBlur = 0;
 
     // palica
     drawBat(bat);
